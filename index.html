@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Village Track Demo</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%239c5230%27/%3E%3Cpath d=%27M8 22h16v-6l-3-4H12l-3 4z%27 fill=%27%23fff%27/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <div id="hud" class="hidden">
+        <div class="hud-left">
+          <div class="speed"><span id="speed-value">0</span><span class="unit">km/h</span></div>
+          <div id="surface" class="surface dirt"><span class="dot"></span><span id="surface-label">Dirt</span></div>
+        </div>
+        <div class="hud-right">
+          <div id="lap-time">Lap --</div>
+          <div id="best-time">Best --</div>
+        </div>
+      </div>
+
+      <div id="touch" class="hidden">
+        <div class="touch-group">
+          <button class="tbtn" data-key="left" aria-label="Left">&#9664;</button>
+          <button class="tbtn" data-key="right" aria-label="Right">&#9654;</button>
+        </div>
+        <div class="touch-group">
+          <button class="tbtn brake" data-key="brake" aria-label="Brake">BRAKE</button>
+          <button class="tbtn gas" data-key="gas" aria-label="Gas">GAS</button>
+        </div>
+      </div>
+
+      <div id="help" class="hidden">
+        <b>W</b>/<b>&uarr;</b> gas &nbsp; <b>S</b>/<b>&darr;</b> brake / reverse &nbsp;
+        <b>A</b><b>D</b>/<b>&larr;</b><b>&rarr;</b> steer &nbsp; <b>R</b> reset &nbsp; <b>C</b> camera
+      </div>
+
+      <div id="loading">
+        <div class="loading-inner">
+          <div class="loading-title">Village Track</div>
+          <div class="bar"><div id="bar-fill"></div></div>
+          <div id="loading-text">Loading Hilux...</div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
